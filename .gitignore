@@ -1,0 +1,11 @@
+/revancha-backend/
+/revancha-frontend/
+
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.DS_Store
+node_modules/
+.claude/settings.local.json
+.claude/worktrees/
