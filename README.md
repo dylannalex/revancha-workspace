@@ -5,7 +5,7 @@ Orchestration repo for Revancha, a multi-user web app that tracks board game res
 | Repo | What it holds |
 | --- | --- |
 | `revancha-backend` | API on Cloudflare Workers (Hono, Drizzle, D1, Better Auth) |
-| `revancha-frontend` | Installable web app (React, Vite, Tailwind) and the Worker that serves it |
+| `revancha-frontend` | Installable web app (React, Vite, Tailwind) on Cloudflare Pages |
 
 - [docs/product.md](docs/product.md): what the product does and the rules it follows
 - [docs/adr/](docs/adr/README.md): decisions that bind more than one repo
