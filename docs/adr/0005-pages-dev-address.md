@@ -1,6 +1,6 @@
 # 0005: The frontend runs on Cloudflare Pages
 
-**Status:** accepted, 2026-12-23. Refines [0002](0002-cloudflare-stack.md).
+**Status:** accepted, 2026-12-23. Refines [0002](0002-cloudflare-stack.md) and [0003](0003-single-origin.md): the proxy is now a Pages Function.
 
 The address should be just the product name, without paying for a domain yet.
 
